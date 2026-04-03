@@ -7,7 +7,7 @@ function getIo(server) {
 
   const io = new Server(server, { cors: { origin: "*" } });
   io.on("connection", (socket) => {
-    console.log("User connected:", socket.id);
+    console.log("User connected:", socket.id);;
 
     // JOIN ROOM
     socket.on("joinRoom", ({ roomId, userId, username }) => {
