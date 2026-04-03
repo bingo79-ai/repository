@@ -1,0 +1,86 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to bottom right, #f0f4c3, #e1bee7);
+  height: 100vh;
+  justify-content: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.room-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #3e2723;
+}
+
+.status {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #5d4037;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+}
+
+.cell {
+  height: 100px;
+  font-size: 30px;
+  border: 2px solid #3e2723;
+  border-radius: 10px;
+  background-color: #fff;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.cell:hover {
+  background-color: #ffe082;
+  transform: scale(1.05);
+}
+
+.cell.X {
+  color: #d32f2f;
+}
+
+.cell.O {
+  color: #1976d2;
+}
+
+.result {
+  font-size: 2rem;
+  margin-top: 20px;
+}
+
+.result.win {
+  color: #388e3c;
+}
+
+.result.lose {
+  color: #d32f2f;
+}
+
+.result.draw {
+  color: #f57f17;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+.control-button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #3e2723;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.control-button:hover {
+  background-color: #5d4037;
+}
